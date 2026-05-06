@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 import { 
-  ArrowLeft, Save, ShieldCheck, User, Camera, 
+  ArrowLeft, Save, User, Camera, 
   Trash2, Globe, CheckCircle2, AlertCircle, GitCommit 
 } from 'lucide-react';
 

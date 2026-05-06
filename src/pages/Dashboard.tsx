@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { 
   Search, Plus, Users, Globe, MapPin, LogOut, ChevronRight, 
-  GitBranch, ShieldAlert, X, Check, UserX, MessageSquare, Send, Camera 
+  GitBranch, X, Check, UserX, MessageSquare, Send, Camera 
 } from 'lucide-react';
 
 interface DashboardProps {

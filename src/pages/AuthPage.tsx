@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Lock, User, ArrowRight, Loader2, ShieldCheck, Eye, EyeOff, AlertCircle, ChevronLeft, Hexagon } from 'lucide-react';
+import { Mail, Lock, User, ArrowRight, ShieldCheck, Eye, EyeOff, AlertCircle, ChevronLeft, Hexagon } from 'lucide-react';
 import axios from 'axios';
 
 const AuthPage: React.FC<{ onLoginSuccess: (token: string, user: any) => void }> = ({ onLoginSuccess }) => {
